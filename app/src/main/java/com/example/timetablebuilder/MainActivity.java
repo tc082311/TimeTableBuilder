@@ -1,0 +1,36 @@
+package com.example.timetablebuilder;
+
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.widget.VideoView;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
+
+        VideoView videoView = findViewById(R.id.videoview);
+        Uri videoPath = Uri.parse( "android.resource://" + getPackageName() + "/" + R.raw.splash);
+        videoView.setVideoURI(videoPath);
+
+        videoView.setOnCompletionListener(mp -> {
+
+            Intent intent = new Intent(MainActivity.this, LoginActivity.class);
+            startActivity(intent);
+            finish();
+        });
+
+        videoView.start();
+
+    }
+}

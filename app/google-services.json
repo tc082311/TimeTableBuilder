@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827314916443",
+    "project_id": "timetablebuilder-e1368",
+    "storage_bucket": "timetablebuilder-e1368.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827314916443:android:02613ac4bf0ff11711437e",
+        "android_client_info": {
+          "package_name": "com.example.timetablebuilder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH6IFuOSWhJS1Dtj9oe6wX0fdn877_oA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
